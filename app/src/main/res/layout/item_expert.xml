@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ligne wa7da mel liste: icone + ma3loumet el expert + indicateur disponibilité -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/card_background"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="@dimen/spacing_medium">
+
+    <!-- Icone mta3 el specialite -->
+    <ImageView
+        android:id="@+id/imgSpecialite"
+        android:layout_width="@dimen/icon_size_list"
+        android:layout_height="@dimen/icon_size_list"
+        android:background="@drawable/bg_icon_circle"
+        android:contentDescription="@string/desc_specialty_icon"
+        android:padding="@dimen/icon_padding"
+        android:scaleType="fitCenter" />
+
+    <!-- Esm, specialite w tarif -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/spacing_medium"
+        android:layout_marginEnd="@dimen/spacing_small"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/txtNom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_name"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtSpecialite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/text_body" />
+
+        <TextView
+            android:id="@+id/txtTarif"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_tiny"
+            android:textColor="@color/text_price"
+            android:textSize="@dimen/text_body"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Indicateur disponibilité: el couleur tetbadel mel code -->
+    <View
+        android:id="@+id/viewDisponibilite"
+        android:layout_width="@dimen/status_dot_size"
+        android:layout_height="@dimen/status_dot_size" />
+</LinearLayout>
