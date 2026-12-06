@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- El masafet -->
+    <dimen name="spacing_tiny">4dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_large">24dp</dimen>
+
+    <!-- Les formes -->
+    <dimen name="corner_radius">12dp</dimen>
+    <dimen name="divider_height">1dp</dimen>
+
+    <!-- Les icones w les indicateurs -->
+    <dimen name="icon_size_list">48dp</dimen>
+    <dimen name="icon_padding">10dp</dimen>
+    <dimen name="icon_size_detail">72dp</dimen>
+    <dimen name="icon_padding_detail">16dp</dimen>
+    <dimen name="status_dot_size">14dp</dimen>
+
+    <!-- Les boutons w 7ajm el touch minimum -->
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="touch_target_min">48dp</dimen>
+
+    <!-- 7ajm el khotout -->
+    <dimen name="text_title">22sp</dimen>
+    <dimen name="text_name">17sp</dimen>
+    <dimen name="text_body">14sp</dimen>
+    <dimen name="text_small">12sp</dimen>
+</resources>
